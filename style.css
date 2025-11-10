@@ -1,0 +1,36 @@
+ body {
+      font-family:'Poppins', sans-serif; ;
+    }
+.container text-center{background-color: #ffc4c4;}
+    .hero {
+      background: linear-gradient(135deg, #ffd6e8, #ffc4c4);
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6d4e6f;
+    }
+    #about{ background: linear-gradient(90deg, #6d4e6f, #ff6b81);
+      color: white;}
+    
+
+    .product-card:hover {
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+
+    .btn-pink {
+      background-color: #ff6b81;
+      color: white;
+    }
+
+    .btn-pink:hover {
+      background-color: #ff3b5a;
+    }
+
+    .gradient-footer {
+      background: linear-gradient(90deg, #6d4e6f, #ff6b81);
+      color: white;
+    }
+    h1{font-family: myfirstfont;src: url(./Super\ Frosting.ttf);}
+    
